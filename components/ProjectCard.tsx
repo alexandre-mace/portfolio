@@ -75,7 +75,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             )}
           </div>
           <span className="flex flex-wrap items-center gap-1.5">
-            <Badge variant="outline" className="font-mono font-normal text-muted-foreground">
+            <Badge variant="outline" className="bg-background font-mono font-normal text-muted-foreground">
               {project.tech}
             </Badge>
             {project.tags.map((tag) => (
